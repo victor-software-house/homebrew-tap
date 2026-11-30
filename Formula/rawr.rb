@@ -1,7 +1,7 @@
 class Rawr < Formula
   desc "Bring Claude Code agents back into their Rex panes after a restart"
   homepage "https://github.com/victor-software-house/rawr"
-  version "0.0.7"
+  version "0.0.8"
   license "MIT"
 
   # Each release builds for macOS on Apple silicon and for Linux on x64 only.
@@ -12,11 +12,11 @@ class Rawr < Formula
 
     on_arm do
       url "https://github.com/victor-software-house/rawr/releases/download/v#{version}/rawr_#{version}_macos_arm64.tar.gz"
-      sha256 "cfffd2f16d9962d83334aff5cdaeb8358574b70fd3ac975e65bd13a0260cba72"
+      sha256 "d7cd07747b0e9002b08d1b0799a84dfacad7b5a148576b25d2de2badd8c6ef53"
     end
     on_intel do
       url "https://github.com/victor-software-house/rawr/releases/download/v#{version}/rawr_#{version}_macos_arm64.tar.gz"
-      sha256 "cfffd2f16d9962d83334aff5cdaeb8358574b70fd3ac975e65bd13a0260cba72"
+      sha256 "d7cd07747b0e9002b08d1b0799a84dfacad7b5a148576b25d2de2badd8c6ef53"
     end
   end
 
@@ -25,11 +25,11 @@ class Rawr < Formula
 
     on_intel do
       url "https://github.com/victor-software-house/rawr/releases/download/v#{version}/rawr_#{version}_linux_x64.tar.gz"
-      sha256 "2dd9aa33737a093f1f08d6b0e2043a7103b480f104d82491d21997922c969e75"
+      sha256 "a66cb48274b5eb6a91221fa48544bfe63573905a431b5f94fc88557ef118da04"
     end
     on_arm do
       url "https://github.com/victor-software-house/rawr/releases/download/v#{version}/rawr_#{version}_linux_x64.tar.gz"
-      sha256 "2dd9aa33737a093f1f08d6b0e2043a7103b480f104d82491d21997922c969e75"
+      sha256 "a66cb48274b5eb6a91221fa48544bfe63573905a431b5f94fc88557ef118da04"
     end
   end
 
