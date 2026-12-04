@@ -1,6 +1,6 @@
 cask "signd" do
-  version "0.0.24"
-  sha256 "b71a2eee3c67c63c093fc706eb05f69e200ca72a9b0789d95fdafe2a63937f65"
+  version "0.0.26"
+  sha256 "81f1c821d809335e220e5c31a1441dbcfee28cdefd43b958583327a9567afd3c"
 
   url "https://github.com/victor-software-house/signd/releases/download/v#{version}/signd.pkg"
   name "signd"
